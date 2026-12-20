@@ -1,6 +1,5 @@
+# Campus Library Manager
 # library-manager
-Campus Library Manager
-
 ## Project Description
 
 This is a simple Library Management System built using Python and OOP concepts.
